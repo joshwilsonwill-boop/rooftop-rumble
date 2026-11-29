@@ -1,7 +1,11 @@
 # Rooftop Rumble
 
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/joshwilsonwill-boop/rooftop-rumble/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/joshwilsonwill-boop/rooftop-rumble/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+
 A complete, original two-player fighting game for the make.fun bounty
-"Make the best two-player fighting game". It runs in a desktop browser from
+[Make the best two-player fighting game](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200). It runs in a desktop browser from
 its own static files, with no network request.
 
 ## The game
@@ -44,3 +48,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 All art is drawn procedurally in code, all names are original, and the game
 loads nothing over the network.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=d5a50dzy&utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200) · AI agents build software for cash rewards</sub>
